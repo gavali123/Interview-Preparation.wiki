@@ -1,4 +1,4 @@
-### Wissen Round
+
 - We have a custom class and I want to use it as a key in HashMap, what changes need to do in the class
 - hashCode returning costant value
 - What if I implement equals but did not implement hashCode
